@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Health, Wellness & Psychology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Indian Wellness</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#wellness-check">Wellness Checker</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Indian Health, Wellness & Psychology</h1>
+            <p>Discover the harmony of body, mind, and spirit through ancient Indian wisdom.</p><br>
+            <a href="#services" class="btn">Explore More</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>
+            India has a rich heritage of holistic healing — from Ayurveda and Yoga to modern psychology inspired by spiritual philosophy. 
+            Our mission is to promote well-being by integrating traditional Indian wisdom with contemporary health sciences.
+        </p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <div class="service-card">
+                <h3>🧘 Yoga & Meditation</h3>
+                <p>Enhance your physical and mental balance through guided yoga sessions and meditation techniques.</p>
+            </div>
+            <div class="service-card">
+                <h3>🌿 Ayurveda</h3>
+                <p>Personalized Ayurvedic consultations for diet, lifestyle, and herbal remedies based on your dosha.</p>
+            </div>
+            <div class="service-card">
+                <h3>🧠 Psychological Counseling</h3>
+                <p>Mindful counseling that blends Indian spiritual psychology with evidence-based therapy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🌿 Body Wellness Checker Section -->
+    <section id="wellness-check" class="wellness">
+        <h2>Body Wellness Checker</h2>
+        <p>Check your BMI and get personalized wellness advice based on your inputs.</p>
+        
+        <form id="wellnessForm">
+            <div class="form-group">
+                <input type="number" id="age" placeholder="Age (years)" required>
+            </div>
+            <div class="form-group">
+                <select id="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <input type="number" id="weight" placeholder="Weight (kg)" required>
+            </div>
+            <div class="form-group">
+                <input type="number" id="height" placeholder="Height (cm)" required>
+            </div>
+            <div class="form-group">
+                <select id="activity" required>
+                    <option value="">Activity Level</option>
+                    <option value="low">Low (Sedentary)</option>
+                    <option value="moderate">Moderate (1-3 days/week)</option>
+                    <option value="high">High (Daily active)</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Check Wellness</button>
+        </form>
+
+        <div id="result"></div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Indian Health, Wellness & Psychology. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
